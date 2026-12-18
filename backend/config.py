@@ -21,7 +21,7 @@ SERVER_PORT = 5000
 # IP yang akan digunakan Android untuk konek
 # Ganti dengan IP komputer kamu!
 # Contoh: "http://192.168.1.100:5000"
-ANDROID_SERVER_URL = "http://192.168.1.11:5000"  # ⚠️ UBAH INI!
+ANDROID_SERVER_URL = "http://192.168.1.50:5000"  # ⚠️ UBAH INI!
 
 # ============================================
 # DATA CONFIGURATION

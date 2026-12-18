@@ -11,7 +11,7 @@ from datetime import datetime
 # ========================================
 # KONFIGURASI - UBAH SESUAI SETUP KAMU
 # ========================================
-SERVER_URL = "http://192.168.1.11:5000"  # Ganti dengan IP laptop kamu
+SERVER_URL = "http://192.168.1.50:5000"  # Ganti dengan IP laptop kamu
 
 # Test data yang akan dikirim (simulasi Android)
 TEST_ANDROID_DATA = {
